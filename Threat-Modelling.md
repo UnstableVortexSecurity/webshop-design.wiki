@@ -1,6 +1,6 @@
 # Target of Evaluation
 
-![alt_text](Threat-Modeling/Target-of-Evaluation.png "image_tooltip")
+![alt_text](https://xwiki.kmlabz.com/bin/download/Projektek/UnstableVortex/Threat%20Modeling/WebHome/Target-of-Evaluation.png?rev=1.2)
 
 # Security requirements and objectives
 
@@ -36,11 +36,11 @@ Logical:
 *   Personal data of users
 *   Login credentials
 
-![alt_text](Threat-Modeling/Full-system.png)
+![alt_text](https://xwiki.kmlabz.com/bin/download/Projektek/UnstableVortex/Threat%20Modeling/WebHome/Full-system.png?rev=1.1)
 
 ## Use Cases
 
-![alt_text](Threat-Modeling/UseCase-diagram.png)
+![alt_text](https://xwiki.kmlabz.com/bin/download/Projektek/UnstableVortex/Threat%20Modeling/WebHome/UseCase-diagram.png?rev=1.1)
 
 ## Weaknesses - Potential points of attack
 
