@@ -22,15 +22,13 @@
 
 ## Assets
 
-Physical:
+**Physical:** there are no physical assets
 
-*   ‒
-
-Human:
+**Human:**
 
 *   Users
 
-Logical:
+**Logical:**
 
 *   CAFF files
 *   Personal data of users
@@ -75,6 +73,6 @@ Logical:
 
 # Identify countermeasures
 
-1. Enforce minimum passwrd length
+1. Enforce minimum password length
 2. Monitor the firewall
-3. Monitor permissions, previleged users and backups
+3. Monitor permissions, privileged users and backups
