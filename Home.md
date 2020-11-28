@@ -1,4 +1,4 @@
-This wiki contains documentation about the work done by the UnstableVortex team.
+This wiki contains the documentation of the work done by the UnstableVortex team.
 
 ## Design phase 
 
